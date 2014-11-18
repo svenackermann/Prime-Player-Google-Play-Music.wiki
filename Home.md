@@ -1,5 +1,7 @@
 Welcome to the **Prime Player for Google Play Music** wiki!
 
+You can find some useful information here. Feel free to contribute.
+
 [[Advanced miniplayer features]]
 
 [[Keyboard shortcuts explained]]
