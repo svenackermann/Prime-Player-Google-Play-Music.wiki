@@ -4,7 +4,7 @@ This page lists some advanced features in the miniplayer that are not that obvio
 1. Enable panels in Chrome: Type chrome://flags in your url bar, search for "Panels" (in German it is called "Steuerfelder") and enable this. Make sure you restart Chrome.
 2. Go to options and set miniplayer type to panel or detached panel.
 3. Now the miniplayer should be in a panel and stay on top. Note that it will be pinned to the bottom right of your screen if you move it there. This is a "feature" of Chrome.
-This feature of Chrome isn't available for all platforms. It should work on Windows and Mac machines.
+The panel feature of Chrome isn't available for all platforms. It should work on Windows and Mac machines.
 
 ### Quick search
 Just type "q" while the miniplayer has focus. The quicklinks will open with search field ready for your input.
