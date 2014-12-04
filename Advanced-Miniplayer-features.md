@@ -27,3 +27,22 @@ You can click on the title, album or artist link in the miniplayer with the ctrl
 ### Open lyrics from anywhere
 In the standard view of the miniplayer you can easily open the lyrics for the current song by clicking the list icon (right next to the shuffle icon). But did you know that you can also show lyrics for each song in the different playlist views (e.g. album view, search results, queue, ...) by clicking on the song title?
 Both clicks will show the lyrics directly in the miniplayer by default. However, if you shift+click, then a new browser tab will be opened that shows the corresponding page on songlyrics.com. In the options you can also set to open the tab by default (shift+click will then show the lyrics in the miniplayer).
+
+### (Re-)sizing
+The miniplayer is an ordinary browser window (or a so called "panel" if you enabled that, see above), so it can be resized by pulling on the edges with your mouse.
+
+There are different types of views that you typically need different sizes for:
+* standard view (the player with album art, current song and media buttons)
+* quicklist view (you get it when you click the "+" icon in the standard view)
+* playlist view (e.g. the queue, an album or a playlist, all showing songs in rows)
+* playlists list view (e.g. now playing, radio or your albums, all showing playlists in rows)
+* album containers view (e.g. artists or genres, all showing containers of albums in rows)
+* mixed view (a mix of the 3 above, e.g. search results or "featured")
+* lyrics view (guess what that displays)
+
+The size of the standard view also depends on the layout you have chosen in the options (normal, compact, hbar).
+Prime Player provides reasonable default sizes for each type of view. However if you change the size of any of that views, Prime Player will automatically save that and restore that size whenever the view type is opened again.
+
+Prime Player also saves and restores the position of the miniplayer when you move it.
+
+Note that resizing and positioning might not always work as you expect if you use the "panel" style, because panels cannot be controlled like ordinary browser windows.
