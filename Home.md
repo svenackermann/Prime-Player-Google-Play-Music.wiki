@@ -5,3 +5,5 @@ You can find some useful information here. Feel free to contribute.
 [[Advanced miniplayer features]]
 
 [[Keyboard shortcuts explained]]
+
+[[Last.fm connection]]
