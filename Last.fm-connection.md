@@ -1,0 +1,13 @@
+This page describes some details how the integration with last.fm works.
+
+### Connect to last.fm
+Once you're connected (you can do that from the options page), Prime Player is able to get and change the loved status for each song, to send the now playing status and to scrobble. Without a connection you only can display the last.fm data in the miniplayer (scrobble/listeners counter).
+
+If you cannot connect, Prime Player should display a reason on the options page when you hover over the error icon next to the connect link. If the last.fm webservice is not available, just try again later. If you're on a company network or using a proxy, the last.fm webservice might be blocked. Try to open this [link](http://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=1ecc0b24153df7dc6ac0229d6fcb8dda&artist=cher&track=believe&format=json) in your browser. If it displays some crytic text containing information about the song "Believe" by Cher, then the webservice should work, otherwise your browser might tell you what's the problem.
+
+### The last.fm webservice
+Prime Player uses the [last.fm webservice](http://www.last.fm/api) to communicate with last.fm. Sometimes this service is not available or unstable (e.g. due to high traffic), so you might experience problems from time to time. Note the following information on how Prime Player handles errors during the several types of last.fm actions:
+* **get loved status / love / unlove**: The miniplayer will display a broken heart. When you hover over it, you get a (more or less) detailed error description. You can click the heart to try to load the loved status again (after that you can love / unlove again).
+* **send now playing**: There is no specific handling. On errors this message is just lost, so you won't see on last.fm what track is currently playing.
+* **scrobble**: Each song that could not be scrobbled is saved for later scrobbling (if it is an error that allows to retry scrobbling like the webservice is not available; if e.g. the track is not known by last.fm, it will not be retried as it will never work). As soon as Prime Player detects that the webservice is available again, all saved songs will be retried to scrobble. If this succeeds, you should see the songs on last.fm with the correct timestamps. Note that a maximum of 50 songs can be saved, so if the 51st song comes in, the 1st will be dropped.
+* **connect**: See above, if you cannot connect to last.fm, an error icon is displayed on the options page.
