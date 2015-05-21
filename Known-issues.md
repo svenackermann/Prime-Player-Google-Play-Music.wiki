@@ -1,0 +1,5 @@
+### On song position change / fast forward the Google Music tab is activated
+This is a workaround because for some reason it's not possible to change the song position when the Google Music tab is currently not displayed. Prime Player tries to make it visible (i.e. unminimizes the Chrome window and activates the Google Music tab), then set the song position and afterwards restores the previous situation (i.e. reactivate the previously active tab and minimizes the window). So, you'll see the Chrome window/tab flash for a second.
+
+### Sometimes lists cannot be loaded when Prime Player just has opened the Google Music tab
+If you don't have a Google Music tab open and click a quicklink / favorite link or maybe start a search (from miniplayer or omnibox), then Prime Player will try to open a new Google Music tab, then select the correct page, parse it and display the result (in miniplayer or omnibox). This sometimes does not work when opening Google Music takes too long, because Prime Player cannot detect for sure if loading is finished. Then it might say, the list is empty before it is even loaded in the Google Music tab.
