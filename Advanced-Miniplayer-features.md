@@ -26,7 +26,7 @@ You can click on the title, album or artist link in the miniplayer with the ctrl
 
 ### Open lyrics from anywhere
 In the standard view of the miniplayer you can easily open the lyrics for the current song by clicking the list icon (right next to the shuffle icon). But did you know that you can also show lyrics for each song in the different playlist views (e.g. album view, search results, queue, ...) by clicking on the song title?
-Both clicks will show the lyrics directly in the miniplayer by default. However, if you shift+click, then a new browser tab will be opened that shows the corresponding page on songlyrics.com. In the options you can also set to open the tab by default (shift+click will then show the lyrics in the miniplayer).
+Both clicks will show the lyrics directly in the miniplayer by default. However, if you shift+click, then a new browser tab will be opened that shows the corresponding page of the lyrics provider (e.g. on www.musixmatch.com). In the options you can also set to open the tab by default (shift+click will then show the lyrics in the miniplayer).
 
 ### (Re-)sizing
 The miniplayer is an ordinary browser window (or a so called "panel" if you enabled that, see above), so it can be resized by pulling on the edges with your mouse.
