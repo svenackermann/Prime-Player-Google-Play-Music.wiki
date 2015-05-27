@@ -3,3 +3,6 @@ This is a workaround because for some reason it's not possible to change the son
 
 ### Sometimes lists cannot be loaded when Prime Player just has opened the Google Music tab
 If you don't have a Google Music tab open and click a quicklink / favorite link or maybe start a search (from miniplayer or omnibox), then Prime Player will try to open a new Google Music tab, then select the correct page, parse it and display the result (in miniplayer or omnibox). This sometimes does not work when opening Google Music takes too long, because Prime Player cannot detect for sure if loading is finished. Then it might say "the list is empty" before it is even loaded in the Google Music tab.
+
+### Sometimes lists are not fully loaded in the miniplayer
+There are some lists on the Google Music site (e.g. albums, artists) that are loaded lazily by Google, i.e. only the visible part of the list is available at one moment, other parts are only loaded when you scroll up or down. Prime Player is basically able to fully load such lists. For that it gets all visible elements, then automatically scrolls down, loads the next elements and so on until the end of the list is reached. Unfortunately this only works when Google Music is visible because for some reasons the site does not load the missing elements when it is in background.
