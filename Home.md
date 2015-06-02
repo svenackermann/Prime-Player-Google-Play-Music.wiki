@@ -4,7 +4,7 @@ You can find some useful information here. Feel free to contribute.
 
 [[Known issues]]
 
-[[FAQ]]
+[[FAQ]] / [[FAQ (deutsch)]]
 
 [[Advanced miniplayer features]]
 
