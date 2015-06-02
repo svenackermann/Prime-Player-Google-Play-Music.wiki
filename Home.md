@@ -4,6 +4,8 @@ You can find some useful information here. Feel free to contribute.
 
 [[Known issues]]
 
+[[FAQ]]
+
 [[Advanced miniplayer features]]
 
 [[Keyboard shortcuts explained]]
