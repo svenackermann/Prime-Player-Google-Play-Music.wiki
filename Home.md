@@ -11,3 +11,5 @@ You can find some useful information here. Feel free to contribute.
 [[Keyboard shortcuts explained]]
 
 [[Last.fm connection]]
+
+[[Star ratings support]]
