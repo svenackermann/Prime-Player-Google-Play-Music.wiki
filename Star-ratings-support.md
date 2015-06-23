@@ -1,0 +1,12 @@
+With the update to material design, Google decided to remove the 5-star-ratings lab. So, rating is again just a thumb up or down.
+
+### The stars are still there
+Fortunately, Google did not remove the ratings from its databases, they even still exist on the Google Music page, but you just can't see them. A 1 or 2 star rating is shown as thumb down, a 4 or 5 star rating as thumb up, 3 stars are shown as not rated. If you really want to see the rating, you can inspect the thumbs for a song in a list (like an album or the queue, but not in the player area at the bottom). For that, hit F12 (or Ctrl+Shift+I) on the Google Music page, this will show up the developer tools. Click the magnifier icon on the top left, then click on the thumbs area of a song (again: in a list, not in the player area). Now in the dev tools, the HTML code for the rating should be selected, it looks like this: `<td data-col="rating" data-rating="4" class="">&nbsp;</td>`. The important part is the `data-rating` attribute, it shows your rating. The example shows a song that you rated 4 stars, it will be shown as thumb up.
+
+### How Prime Player's stars support works
+Prime Player has a feature that reads that attribute to show the star rating in the miniplayer (or toast). That's the easy part, it's a bit harder to change the rating. Prime Player can only use the elements on the page to manipulate things. Because there are only buttons for thumb up and down, it's not possible to rate a song sth. else then 5 or 1 star(s). But there's a trick and fortunately it works: If you rate a song 2, 3 or 4 stars from the miniplayer (or toast or keyboard shortcut), Prime Player tricks the thumb up button to set a rating of 2, 3 or 4 (instead of 5), then clicks it and changes it back to set a rating of 5.
+
+It's quite hard (but not impossible) to display the star ratings also on the Google page. I decided to not do this, because it might be really error-prone and Google might completely remove the star ratings at any time, so the work would have been useless.
+
+### Conclusion
+So keep in mind: Your star ratings are still there and can even be changed. Prime Player does not store them internally, they are saved to your Google Music account like before and thus are shared among all your devices. Google might completely remove the star ratings (i.e. the `data-rating` attribute) in the future or even re-add the stars lab. In both cases the 5-star-support of Prime Player will not work anymore and you should disable it.
