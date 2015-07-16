@@ -1,8 +1,8 @@
 This page lists some advanced features in the miniplayer that are not that obvious, so you might not know them yet.
 
 ### Make the miniplayer stay on top
-1. Enable panels in Chrome: Type chrome://flags in your url bar, search for "Panels" (in German it is called "Steuerfelder") and enable this. Make sure you restart Chrome.
-2. Go to options and set miniplayer type to panel or detached panel.
+1. Go to Prime Player options and set miniplayer type to panel or detached panel. A hint should appear with a link that leads you to chrome://flags/#enable-panels. 
+1. Click that link or type the address in the URL bar. This should bring you to the "Panels" option (in German it is called "Steuerfelder"). Enable this option and restart Chrome.
 3. Now the miniplayer should be in a panel and stay on top. Note that it will be pinned to the bottom right of your screen if you move it there and only stay on top while pinned. This is a "feature" of Chrome.
 The panel feature of Chrome isn't available for all platforms. It should work on Windows and Mac machines.
 
