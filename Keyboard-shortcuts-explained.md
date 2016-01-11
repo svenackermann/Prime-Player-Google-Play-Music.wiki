@@ -2,6 +2,8 @@ Because users constantly have problems with keyboard shortcuts, especially when 
 
 If everything works for you, then congratulations. Else you may find an answer here.
 
+Note that Chrome cannot read keyboard inputs in a program that is running as administrator unless Chrome is also ran as administrator. This is a common issue with Steam games.
+
 ### Responsibilities
 First, you should find out who or what is responsible for your non-working shortcut. There's a chain of software your pressed key goes through:
 
