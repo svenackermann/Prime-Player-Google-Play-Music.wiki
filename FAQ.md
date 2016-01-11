@@ -11,7 +11,7 @@ There's a link on the options page to open the shortcut settings. In the opened 
 Since Chrome 35 global keyboard shortcuts are supported. In the keyboard settings (see above) you can now select for each shortcut if it should work globally or only in Chrome.
 
 ### Why are the multimedia keys (play, pause, etc.) of my keyboard not working here?
-Since version 31.0.1622 Chrome supports media keys (see [Chromium issue](https://code.google.com/p/chromium/issues/detail?id=131612)). If it does not work for you, try updating Chrome. As far as I know, non-global media keys only work on Windows and for global media keys you need at least Chrome 33.0.1726.0 (see question above), so if you're not on Windows you will need Chrome 33 for the media keys to work.
+Since version 31.0.1622 Chrome supports media keys (see [Chromium issue](https://code.google.com/p/chromium/issues/detail?id=131612)). If it does not work for you, try updating Chrome. As far as I know, non-global media keys only work on Windows and for global media keys you need at least Chrome 33.0.1726.0 (see question above), so if you're not on Windows you will need Chrome 33 for the media keys to work., See alse [[Keyboard-shortcuts-explained]].
 
 ### I like the new Chrome notifications, but why do they provide that little information about the song?
 It's a limitation of Chrome. The new notifications can only display some Text, a single image and up to two buttons. You can use the option "Use miniplayer style for toasts" to have the full functionality of the miniplayer also for toasts, but I can't use the notifications for that.
